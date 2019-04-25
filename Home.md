@@ -1,3 +1,5 @@
+## Nodes ##
+You can get etfx nodes binaries [here](https://github.com/etfx-dev/go-etfx/releases). 
 ## Wallets ##
 ETFX node is fully RPC-compatible with Ethereum. So it is possible to use original [Ethereum Wallets](https://github.com/ethereum/mist/releases). 
 After installing OS - specific package we suggest to use standard `--rpc` argument with path to your node's ipc. Or you can use our wrapper script:
